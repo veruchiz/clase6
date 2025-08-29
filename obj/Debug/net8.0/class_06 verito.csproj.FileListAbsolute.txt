@@ -1,0 +1,14 @@
+C:\Users\Alumno\Desktop\class_06 verito\bin\Debug\net8.0\class_06 verito.exe
+C:\Users\Alumno\Desktop\class_06 verito\bin\Debug\net8.0\class_06 verito.deps.json
+C:\Users\Alumno\Desktop\class_06 verito\bin\Debug\net8.0\class_06 verito.runtimeconfig.json
+C:\Users\Alumno\Desktop\class_06 verito\bin\Debug\net8.0\class_06 verito.dll
+C:\Users\Alumno\Desktop\class_06 verito\bin\Debug\net8.0\class_06 verito.pdb
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.AssemblyInfoInputs.cache
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.AssemblyInfo.cs
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.dll
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\refint\class_06 verito.dll
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.pdb
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\class_06 verito.genruntimeconfig.cache
+C:\Users\Alumno\Desktop\class_06 verito\obj\Debug\net8.0\ref\class_06 verito.dll
